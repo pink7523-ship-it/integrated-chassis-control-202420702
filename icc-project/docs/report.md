@@ -179,8 +179,11 @@ lateralDevMax가 커지는 Trade off가 발생한 것으로 추정된다.
 ## 6. 참고문헌
 
 [1] ISO 3888-1:2018 — Passenger cars — Test track for a severe lane-change manoeuvre.
+
 [2] ISO 4138:2021 — Steady-state circular driving behaviour.
+
 [3] R. Rajamani, *Vehicle Dynamics and Control*, 2nd ed., Springer 2012. §2.5 (yaw rate response), §8 (ESC).
+
 [4] J. Y. Wong, *Theory of Ground Vehicles*, 4th ed., Wiley 2008.
 
 ---
